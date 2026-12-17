@@ -95,7 +95,8 @@ const rules: KarabinerRules[] = [
       e: app("Mail"),
       // *X*afari
       x: app("Safari"),
-      r: app("RustRover")
+      r: app("RustRover"),
+      h: app("Herdr"),
     },
 
     // TODO: This doesn't quite work yet.
