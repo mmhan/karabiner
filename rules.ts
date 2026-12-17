@@ -97,6 +97,7 @@ const rules: KarabinerRules[] = [
       x: app("Safari"),
       r: app("RustRover"),
       h: app("Herdr"),
+      d: app("Diffity"),
     },
 
     // TODO: This doesn't quite work yet.
